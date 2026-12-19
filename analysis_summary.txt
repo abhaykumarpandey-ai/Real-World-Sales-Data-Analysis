@@ -1,0 +1,9 @@
+REAL-WORLD SALES DATA ANALYSIS
+========================================
+Total Sales: 2296195.59
+Total Profit: 286241.42
+Total Quantity: 37820
+Average Sales: 230.15
+Best Category: Technology
+Best Region: West
+Most Profitable Category: Technology
